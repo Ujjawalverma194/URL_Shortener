@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <style>
+         body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+       justify-content: center;
+       background-color: rgba(222, 61, 88, 0.694);
+      }
+      .signup{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 50px 0;
+        width: 30vw;
+        height: 70vh;
+        background-color: white;
+         border-radius: 20px;
+      }
+      form{
+        display: flex;
+        flex-direction: column;
+        
+        width: 25vw;
+        height: 40vh;
+      }
+      form input{
+        height: 50px;
+        border-radius: 10px;
+        margin: 8px 0;
+        font-size: 20px;
+        padding: 5px;
+        
+      }
+      form label{
+        font-size: 25px;
+      }
+      button{
+        margin-top: 20px;
+        padding: 10px;
+        border-radius: 10px;
+        cursor: pointer;
+        background-color:blue;
+        border: none;
+        font-size: 20px;
+      }
+      h1{
+        font-size: 40px;
+      }
+     
+
+    </style>
+</head>
+<body>
+    <div class="signup">
+    <h1>Sign Up</h1>
+    <form action="/user" method="post">
+        <label for=""> Enter Your FullName</label>
+        <input type="text" name="name" placeholder="abcd">
+         <label for=""> Email</label>
+        <input type="email" name="email" placeholder="abc123@gmail.com">
+         <label for=""> Password</label>
+        <input type="password" name="password" placeholder="">
+        <button type="submit">SignUp?</button>
+
+    </form>
+    </div>
+</body>
+</html>
